@@ -96,7 +96,7 @@ Keeping these here, because writing them down is how they stuck.
 ```
 Java-Projects/
   README.md                 this file
-  (class work folders)      one folder per topic or week
+  (class work folders)      one folder containing java source files
   CS-Timetable-System/      the timetable project
     src/  data/  exports/  screenshots/  run.bat  README.md
 ```
