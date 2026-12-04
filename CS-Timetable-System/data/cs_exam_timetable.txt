@@ -1,0 +1,13 @@
+date;day;start;end;code;title;groups;venue;invigilators
+2026-12-11;Friday;08:00;10:00;CSC309;Artificial Intelligence;A & B;Amphitheater Left-Wing 1;Nzenwata, Osundina, Caleb
+2026-12-11;Friday;08:00;10:00;CSC309;Artificial Intelligence;C & D;Amphitheater Left-Wing 2;Adekola, Adeniyi, Nwachukwu
+2026-12-14;Monday;08:00;10:00;CSC333;Database System Design;A & B;Amphitheater Right-Wing 1;Alfred, Osundina, Caleb
+2026-12-14;Monday;15:00;17:00;ICT305;Data Communication;A & B;Amphitheater Left-Wing 1;Fatade, Idepefo, Somefun
+2026-12-14;Monday;08:00;10:00;CSC333;Database System Design;C & D;Amphitheater Right-Wing 2;Akinwunmi, Adeniyi, Oye
+2026-12-14;Monday;15:00;17:00;ICT305;Data Communication;C & D;Amphitheater Left-Wing 2;Famodimu, Adekola, Nwachukwu
+2026-12-15;Tuesday;15:00;17:00;CSC307;Linux System Administration;A & B;Amphitheater Left-Wing 1;Idepefo, Somefun, Caleb
+2026-12-15;Tuesday;15:00;17:00;CSC307;Linux System Administration;C & D;Amphitheater Left-Wing 2;Alfred, Osundina, Nwachukwu
+2026-12-16;Wednesday;08:00;10:00;CSC301;Data Structure;A & B;Amphitheater Right-Wing 1;Alfred, Adekola, Oye
+2026-12-16;Wednesday;08:00;10:00;CSC301;Data Structure;C & D;Amphitheater Right-Wing 2;Nzenwata, Osundina, Caleb
+2026-12-16;Wednesday;15:00;17:00;CSC313;Object Oriented Programming;A & B;Amphitheater Right-Wing 1;Akinwunmi, Adeniyi, Oye
+2026-12-16;Wednesday;15:00;17:00;CSC313;Object Oriented Programming;C & D;Amphitheater Right-Wing 2;Osundina, Caleb, Nwachukwu
